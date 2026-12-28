@@ -1,0 +1,38 @@
+name: Update Profile Terminal
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate terminal SVGs
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: tsalis-dev
+        run: node scripts/update-profile.mjs
+
+      - name: Commit updated SVGs if changed
+        run: |
+          git config user.name "tsalis-dev"
+          git config user.email "239021143+tsalis-dev@users.noreply.github.com"
+          git add assets/dark.svg assets/light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync terminal profile stats"
+            git push
+          fi

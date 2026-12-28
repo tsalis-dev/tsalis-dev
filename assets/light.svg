@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 426" width="980" height="426" role="img" aria-label="tsalis-dev terminal profile">
+  <defs>
+    <clipPath id="win-clip-light">
+      <rect x="0.5" y="0.5" width="979" height="425" rx="12" />
+    </clipPath>
+  </defs>
+
+  <style>
+    text {
+      font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+    }
+    .art text {
+      font-size: 12.6px;
+    }
+    .hdr {
+      font-size: 11.5px;
+    }
+    .sec {
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+  </style>
+
+  <g clip-path="url(#win-clip-light)">
+    <!-- Terminal background -->
+    <rect x="0" y="0" width="980" height="426" fill="#f6f8fa" />
+
+    <!-- Minimal top bar -->
+    <rect x="0" y="0" width="980" height="34" fill="#eef2f6" />
+    <line x1="0" y1="34.5" x2="980" y2="34.5" stroke="#d8dee4" stroke-width="1" />
+
+    <text class="hdr" x="20" y="21" xml:space="preserve"><tspan fill="#1a7f37">$</tspan><tspan fill="#57606a"> fastfetch --user tsalis-dev</tspan></text>
+    <text class="hdr" x="960" y="21" text-anchor="end" fill="#8c959f">synced 2026-12-28</text>
+
+    <!-- Left column: Pure ASCII Bonsai -->
+    <g class="art">
+    <text x="38" y="70.0" xml:space="preserve">              <tspan fill="#2da44e">.&amp;&amp;&amp;%%&amp;&amp;.</tspan></text>
+    <text x="38" y="85.2" xml:space="preserve">           <tspan fill="#1a7f37">.&amp;&amp;&amp;%</tspan><tspan fill="#2da44e">&amp;&amp;&amp;&amp;&amp;&amp;</tspan><tspan fill="#1a7f37">%&amp;.</tspan></text>
+    <text x="38" y="100.4" xml:space="preserve">         <tspan fill="#1a7f37">.&amp;&amp;&amp;&amp;&amp;&amp;</tspan><tspan fill="#2da44e">%&amp;&amp;%</tspan><tspan fill="#1a7f37">&amp;&amp;&amp;&amp;&amp;&amp;.</tspan></text>
+    <text x="38" y="115.6" xml:space="preserve">        <tspan fill="#1a7f37">&amp;&amp;&amp;%</tspan><tspan fill="#2da44e">&amp;&amp;&amp;&amp;&amp;&amp;&amp;%</tspan><tspan fill="#1a7f37">&amp;&amp;&amp;&amp;&amp;%&amp;.</tspan></text>
+    <text x="38" y="130.8" xml:space="preserve">       <tspan fill="#1a7f37">&amp;&amp;&amp;&amp;&amp;&amp;%&amp;&amp;</tspan><tspan fill="#9a6700">\/</tspan><tspan fill="#2da44e">&amp;%&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;</tspan></text>
+    <text x="38" y="146.0" xml:space="preserve">        <tspan fill="#1a7f37">`&amp;&amp;&amp;%&amp;&amp;</tspan><tspan fill="#9a6700">\|/</tspan><tspan fill="#1a7f37">%&amp;&amp;&amp;%&amp;&amp;&amp;&apos;</tspan></text>
+    <text x="38" y="161.2" xml:space="preserve">          <tspan fill="#1a7f37">`&amp;&amp;&amp;</tspan><tspan fill="#9a6700">\\|//</tspan><tspan fill="#2da44e">&amp;&amp;%&amp;&amp;&apos;</tspan>     <tspan fill="#2da44e">.&amp;&amp;%.</tspan></text>
+    <text x="38" y="176.4" xml:space="preserve">  <tspan fill="#2da44e">.&amp;&amp;%&amp;.</tspan>       <tspan fill="#9a6700">`\\|//`</tspan>      <tspan fill="#1a7f37">.&amp;&amp;%</tspan><tspan fill="#2da44e">&amp;&amp;&amp;&amp;&amp;.</tspan></text>
+    <text x="38" y="191.6" xml:space="preserve"><tspan fill="#1a7f37">.&amp;&amp;%</tspan><tspan fill="#2da44e">&amp;&amp;&amp;&amp;&amp;.</tspan>       <tspan fill="#9a6700">\|/</tspan>      <tspan fill="#1a7f37">.&amp;&amp;&amp;&amp;%&amp;&amp;</tspan><tspan fill="#2da44e">&amp;%&amp;&amp;.</tspan></text>
+    <text x="38" y="206.8" xml:space="preserve"><tspan fill="#1a7f37">&amp;&amp;&amp;&amp;&amp;&amp;%&amp;&amp;&amp;&amp;</tspan>       <tspan fill="#9a6700">|</tspan>      <tspan fill="#2da44e">&amp;&amp;&amp;&amp;&amp;%&amp;&amp;&amp;&amp;&amp;&amp;%</tspan></text>
+    <text x="38" y="222.0" xml:space="preserve"> <tspan fill="#1a7f37">`&amp;&amp;%&amp;&amp;</tspan><tspan fill="#9a6700">\/</tspan><tspan fill="#2da44e">&amp;&amp;&apos;</tspan>      <tspan fill="#9a6700">|</tspan>      <tspan fill="#1a7f37">`&amp;&amp;%&amp;&amp;</tspan><tspan fill="#9a6700">\/</tspan><tspan fill="#2da44e">&amp;&amp;%&amp;&amp;&apos;</tspan></text>
+    <text x="38" y="237.2" xml:space="preserve">   <tspan fill="#1a7f37">`&amp;&amp;&amp;</tspan><tspan fill="#9a6700">\\|/`</tspan>     <tspan fill="#9a6700">/|\</tspan>       <tspan fill="#1a7f37">`&amp;&amp;</tspan><tspan fill="#9a6700">\\|/</tspan><tspan fill="#1a7f37">&amp;&amp;&apos;</tspan></text>
+    <text x="38" y="252.4" xml:space="preserve">       <tspan fill="#9a6700">`\\|</tspan>     <tspan fill="#9a6700">/ | \</tspan>        <tspan fill="#9a6700">//`</tspan></text>
+    <text x="38" y="267.6" xml:space="preserve">         <tspan fill="#9a6700">\\____/  |  \_______//</tspan></text>
+    <text x="38" y="282.8" xml:space="preserve">           <tspan fill="#9a6700">`---\  |  /------&apos;</tspan></text>
+    <text x="38" y="298.0" xml:space="preserve">                <tspan fill="#9a6700">\ | /</tspan></text>
+    <text x="38" y="313.2" xml:space="preserve">                 <tspan fill="#9a6700">|||</tspan></text>
+    <text x="38" y="328.4" xml:space="preserve">                 <tspan fill="#9a6700">|||</tspan></text>
+    <text x="38" y="343.6" xml:space="preserve">             <tspan fill="#57606a">____</tspan><tspan fill="#9a6700">|||</tspan><tspan fill="#57606a">____</tspan></text>
+    <text x="38" y="358.8" xml:space="preserve">          <tspan fill="#57606a">___/</tspan>  <tspan fill="#1a7f37">~</tspan>   <tspan fill="#2da44e">~</tspan>  <tspan fill="#57606a">\___</tspan></text>
+    <text x="38" y="374.0" xml:space="preserve">         <tspan fill="#57606a">|_________________|</tspan></text>
+    <text x="38" y="389.2" xml:space="preserve">          <tspan fill="#57606a">\_______________/</tspan></text>
+    </g>
+
+    <!-- Right column: Terminal Specs -->
+    <g>
+      <!-- Prompt header -->
+      <text x="412" y="76" font-weight="700" xml:space="preserve"><tspan fill="#0969da">tsalis-dev</tspan><tspan fill="#57606a">@</tspan><tspan fill="#1a7f37">github</tspan></text>
+      <line x1="412" y1="88" x2="912" y2="88" stroke="#d8dee4" stroke-width="1" />
+
+      <!-- Profile / Environment -->
+      <text x="412" y="110" xml:space="preserve"><tspan fill="#0969da">Focus</tspan><tspan fill="#8c959f"> .......................... </tspan><tspan fill="#1f2328">Software, Mobile &amp; AI Dev Tools</tspan></text>
+      <text x="412" y="131" xml:space="preserve"><tspan fill="#0969da">Languages</tspan><tspan fill="#8c959f"> .................. </tspan><tspan fill="#1f2328">TypeScript, JavaScript, Python, SQL</tspan></text>
+      <text x="412" y="152" xml:space="preserve"><tspan fill="#0969da">Stack</tspan><tspan fill="#8c959f"> ...................... </tspan><tspan fill="#1f2328">React Native, Expo, Node.js, Docker</tspan></text>
+      <text x="412" y="173" xml:space="preserve"><tspan fill="#0969da">AI Tooling</tspan><tspan fill="#8c959f"> ................ </tspan><tspan fill="#1f2328">Agent Skills, Gemini API, Playwright</tspan></text>
+      <text x="412" y="194" xml:space="preserve"><tspan fill="#0969da">Uptime</tspan><tspan fill="#8c959f"> ................................................... </tspan><tspan fill="#1f2328">1y 2m</tspan></text>
+
+      <!-- Projects -->
+      <text class="sec" x="412" y="228" fill="#1f2328">Projects</text>
+      <line x1="412" y1="237" x2="912" y2="237" stroke="#d8dee4" stroke-width="1" />
+      <text x="412" y="258" xml:space="preserve"><tspan fill="#0969da">web-reframe</tspan><tspan fill="#8c959f"> ........ </tspan><tspan fill="#1f2328">Portable Agent Skill (Codex / Claude / AGY)</tspan></text>
+      <text x="412" y="279" xml:space="preserve"><tspan fill="#0969da">finetern-app</tspan><tspan fill="#8c959f"> ............ </tspan><tspan fill="#1f2328">Internship Platform + Gemini AI Mentor</tspan></text>
+      <text x="412" y="300" xml:space="preserve"><tspan fill="#0969da">save2safe</tspan><tspan fill="#8c959f"> ............ </tspan><tspan fill="#1f2328">Offline-First Finance App (Expo + SQLite)</tspan></text>
+
+      <!-- Live Stats -->
+      <text class="sec" x="412" y="334" fill="#1f2328">Stats</text>
+      <text class="hdr" x="912" y="334" text-anchor="end" fill="#8c959f">auto-updated daily</text>
+      <line x1="412" y1="343" x2="912" y2="343" stroke="#d8dee4" stroke-width="1" />
+      <text x="412" y="364" xml:space="preserve"><tspan fill="#0969da">Repos</tspan><tspan fill="#8c959f"> ........... </tspan><tspan fill="#1f2328">4 public</tspan><tspan fill="#8c959f">    </tspan><tspan fill="#0969da">Contributions (1y)</tspan><tspan fill="#8c959f"> ........... </tspan><tspan fill="#1f2328">109</tspan></text>
+      <text x="412" y="385" xml:space="preserve"><tspan fill="#0969da">Commits (1y)</tspan><tspan fill="#8c959f"> ......... </tspan><tspan fill="#1f2328">104</tspan><tspan fill="#8c959f">    </tspan><tspan fill="#0969da">Latest Push</tspan><tspan fill="#8c959f"> .......... </tspan><tspan fill="#1f2328">web-reframe</tspan></text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="979" height="425" rx="12" fill="none" stroke="#d0d7de" stroke-width="1" />
+</svg>
